@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hero.png" alt="Awesome Web Finds：优质网站 · 开源工具 · AI 技能包 精选收藏" width="100%">
+
 <img src="https://img.shields.io/badge/周玄-寻烬工作室-ff6b35?style=for-the-badge" alt="周玄 · 寻烬工作室">
 
 # 把想法做成能装到手机上的东西
